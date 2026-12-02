@@ -1,0 +1,392 @@
+[
+  {
+    "label": "bridge-1-outbound",
+    "samples": 204,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "bridge-1-return",
+    "samples": 204,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "bridge-2-outbound",
+    "samples": 198,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "bridge-2-return",
+    "samples": 198,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "bridge-3-outbound",
+    "samples": 200,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "bridge-3-return",
+    "samples": 200,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "bridge-4-outbound",
+    "samples": 198,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "bridge-4-return",
+    "samples": 198,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "bridge-5-outbound",
+    "samples": 341,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "bridge-5-return",
+    "samples": 341,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "bridge-6-outbound",
+    "samples": 341,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "bridge-6-return",
+    "samples": 341,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "bridge-7-outbound",
+    "samples": 341,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "bridge-7-return",
+    "samples": 341,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "bridge-8-outbound",
+    "samples": 341,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "bridge-8-return",
+    "samples": 341,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "center-steps-east-west",
+    "samples": 287,
+    "maxGroundStep": 0.58,
+    "passed": true
+  },
+  {
+    "label": "center-steps-north-south",
+    "samples": 292,
+    "maxGroundStep": 0.58,
+    "passed": true
+  },
+  {
+    "label": "spring-approach",
+    "samples": 57,
+    "maxGroundStep": 0.66,
+    "passed": true
+  },
+  {
+    "label": "spring-return",
+    "samples": 57,
+    "maxGroundStep": 0.66,
+    "passed": true
+  },
+  {
+    "label": "summer-approach",
+    "samples": 57,
+    "maxGroundStep": 0.024,
+    "passed": true
+  },
+  {
+    "label": "summer-return",
+    "samples": 57,
+    "maxGroundStep": 0.024,
+    "passed": true
+  },
+  {
+    "label": "autumn-approach",
+    "samples": 57,
+    "maxGroundStep": 0.59,
+    "passed": true
+  },
+  {
+    "label": "autumn-return",
+    "samples": 57,
+    "maxGroundStep": 0.59,
+    "passed": true
+  },
+  {
+    "label": "winter-approach",
+    "samples": 57,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "winter-return",
+    "samples": 57,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-1",
+    "samples": 50,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-2",
+    "samples": 47,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-3",
+    "samples": 49,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-4",
+    "samples": 49,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-5",
+    "samples": 47,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-6",
+    "samples": 45,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-7",
+    "samples": 49,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-8",
+    "samples": 43,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-9",
+    "samples": 45,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-10",
+    "samples": 31,
+    "maxGroundStep": 0.8,
+    "passed": true
+  },
+  {
+    "label": "tree-11",
+    "samples": 31,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-12",
+    "samples": 31,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-13",
+    "samples": 31,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-14",
+    "samples": 41,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-15",
+    "samples": 44,
+    "maxGroundStep": 1.307,
+    "passed": true
+  },
+  {
+    "label": "tree-16",
+    "samples": 42,
+    "maxGroundStep": 0.693,
+    "passed": true
+  },
+  {
+    "label": "tree-17",
+    "samples": 44,
+    "maxGroundStep": 1.385,
+    "passed": true
+  },
+  {
+    "label": "tree-18",
+    "samples": 41,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-19",
+    "samples": 42,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-20",
+    "samples": 46,
+    "maxGroundStep": 0.59,
+    "passed": true
+  },
+  {
+    "label": "tree-21",
+    "samples": 44,
+    "maxGroundStep": 0.59,
+    "passed": true
+  },
+  {
+    "label": "tree-22",
+    "samples": 41,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-23",
+    "samples": 46,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-24",
+    "samples": 40,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-25",
+    "samples": 43,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-26",
+    "samples": 39,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-27",
+    "samples": 40,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-28",
+    "samples": 43,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-29",
+    "samples": 40,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-30",
+    "samples": 42,
+    "maxGroundStep": 0.61,
+    "passed": true
+  },
+  {
+    "label": "tree-31",
+    "samples": 44,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-32",
+    "samples": 42,
+    "maxGroundStep": 0.61,
+    "passed": true
+  },
+  {
+    "label": "tree-33",
+    "samples": 47,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-34",
+    "samples": 44,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-35",
+    "samples": 50,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-36",
+    "samples": 48,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-37",
+    "samples": 49,
+    "maxGroundStep": 0.61,
+    "passed": true
+  },
+  {
+    "label": "tree-38",
+    "samples": 46,
+    "maxGroundStep": 0,
+    "passed": true
+  },
+  {
+    "label": "tree-39",
+    "samples": 44,
+    "maxGroundStep": 0,
+    "passed": true
+  }
+]
