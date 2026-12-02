@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import * as THREE from 'three';
+import {world} from './check-tree-geometry.mjs';
+import {fitSummerRoad,anchorBottle} from '../src/summer-repair.js';
+const report=fitSummerRoad(world);assert(report.length>0);assert(report.some(r=>r.removed>0));
+const visual=new THREE.Group();world.add(visual);world.updateMatrixWorld(true);
+const parts=[];world.traverse(o=>{if(o.isMesh&&/^(Drift Bottle|Bottle Neck)$/.test(o.name))parts.push(o);});assert(parts.length>=2);
+const before=new THREE.Box3();parts.forEach(p=>before.expandByObject(p));visual.position.copy(before.getCenter(new THREE.Vector3()));visual.updateMatrixWorld(true);parts.forEach(p=>visual.attach(p));
+const relative=parts.map(p=>p.position.clone());
+const record=anchorBottle(visual,()=>({y:1}),[]);visual.position.copy(record.base).add(new THREE.Vector3(.2,.02,0));visual.updateMatrixWorld(true);
+parts.forEach((p,i)=>assert(p.position.distanceTo(relative[i])<.0001));
+const after=new THREE.Box3().setFromObject(visual);assert(Math.abs(after.min.y-1.08)<.001);assert(Math.abs(after.getCenter(new THREE.Vector3()).x-before.getCenter(new THREE.Vector3()).x)<.3);
+console.log(JSON.stringify({road:report,bottleParts:parts.length,groupMotionStable:true}));
