@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# OS and editor files
+.DS_Store
+**/.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and caches
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
+.vite/
+
+# Codex/local working files
+.codex/
+.agents/
+tmp/
+
+# High-resolution source assets kept outside the deployed site
+source-assets/originals/
+
+# Raw uploaded media stored at the project root
+/*.png
+/*.mp4
+/*.MP4
+
+# Local Netlify folder
+.netlify
