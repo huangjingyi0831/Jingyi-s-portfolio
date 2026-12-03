@@ -1,5 +1,15 @@
-# Jingyi-s-portfolio
-Place some of my daily works and project experiments
+# Jingyi's Portfolio
+
+This repository brings together my visual design portfolio and project experiments.
+
+## Visual portfolio website
+
+React and Vite source, including the site's image and video assets:
+
+- [Portfolio website source](portfolio-website/)
+- [Run and build instructions](portfolio-website/README.md)
+
+From the website directory, run `npm install` and `npm run dev` to start it locally.
 
 ## Memory Islands — Illustrated Edition
 
